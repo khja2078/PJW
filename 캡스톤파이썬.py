@@ -12,10 +12,21 @@ if 'show_wrong_page' not in st.session_state:
 
 # 문제 은행 데이터
 quiz_data = [
-    {"q": "AI의 핵심 기술로 데이터를 학습하는 것은?", "a": "머신러닝"},
-    {"q": "파이썬에서 출력을 위한 함수는?", "a": "print"},
-    {"q": "데이터의 길이를 재는 함수는?", "a": "len"},
-    {"q": "컴퓨터의 뇌 역할을 하는 장치는?", "a": "CPU"}
+    {"q": "Artificial Intelligence", "a": "인공지능"},
+    {"q": "apple", "a": "사과"},
+    {"q": "optimization", "a": "최적화"},
+    {"q": "school", "a": "학교"},
+    {"q": "phenomenon", "a": "현상"},
+    {"q": "theory", "a": "이론"},
+    {"q": "dicovery", "a": "발견"},
+    {"q": "outcome", "a": "결과"},
+    {"q": "terminology", "a": "용어"},
+    {"q": "somehow", "a": "어떻게든"},
+    {"q": "commonplace", "a": "일상적인"},
+    {"q": "electric", "a": "전기의"},
+    {"q": "halt", "a": "중지"},
+    {"q": "gratitude", "a": "감사"},
+    {"q": "extension", "a": "연장"}
 ]
 
 st.title("🧠 AI 학습 퀴즈 앱")
